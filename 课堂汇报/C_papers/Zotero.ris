@@ -1,0 +1,279 @@
+TY  - JOUR
+ID  - Grosselin2019
+TI  - Quality Assessment of Single-Channel EEG for Wearable Devices
+AU  - Grosselin, Fanny
+AU  - Navarro-Sune, Xavier
+AU  - Vozzi, Alessia
+AU  - Pandremmenou, Katerina
+AU  - De Vico Fallani, Fabrizio
+AU  - Attal, Yohan
+AU  - Chavez, Mario
+PY  - 2019
+JF  - Sensors
+VL  - 19
+IS  - 3
+SP  - 601
+DO  - 10.3390/s19030601
+UR  - https://doi.org/10.3390/s19030601
+N1  - C01 | 企业参与算法验证（myBrain Technologies） | 获取入口: https://pmc.ncbi.nlm.nih.gov/articles/PMC6387437/ | 预定PDF: Grosselin2019_Quality_Assessment_of_Single_Channel_EEG_for_Wearable_Devices.pdf
+KW  - C_问题分析与改进
+ER  - 
+
+TY  - JOUR
+ID  - Arpaia2025
+TI  - A Systematic Review of Techniques for Artifact Detection and Artifact Category Identification in Electroencephalography from Wearable Devices
+AU  - Arpaia, Pasquale
+AU  - De Luca, Matteo
+AU  - Di Marino, Lucrezia
+AU  - Duran, Dunja
+AU  - Gargiulo, Ludovica
+AU  - Lanteri, Paola
+AU  - Moccaldi, Nicola
+AU  - Nalin, Marco
+AU  - Picciafuoco, Mauro
+AU  - Robbio, Rachele
+AU  - Visani, Elisa
+PY  - 2025
+JF  - Sensors
+VL  - 25
+IS  - 18
+SP  - 5770
+DO  - 10.3390/s25185770
+UR  - https://doi.org/10.3390/s25185770
+N1  - C02 | 技术系统综述 | 获取入口: https://pmc.ncbi.nlm.nih.gov/articles/PMC12473706/ | 预定PDF: Arpaia2025_A_Systematic_Review_of_Techniques_for_Artifact_Detection_and_Artifact_Catego.pdf
+KW  - C_问题分析与改进
+ER  - 
+
+TY  - JOUR
+ID  - Lee2026
+TI  - A comprehensive evaluation framework for consumer-grade EEG devices: signal quality, robustness, and usability
+AU  - Lee, Yeeun
+AU  - Gwon, Daeun
+AU  - Kim, Kiyoun
+AU  - Park, Seokhwan
+AU  - Sohn, Semin
+AU  - Choi, Minuck
+AU  - Choi, Minho
+AU  - Bae, Jang-Han
+AU  - Ahn, Minkyu
+PY  - 2026
+JF  - Scientific Reports
+VL  - 16
+SP  - 8408
+DO  - 10.1038/s41598-026-39056-8
+UR  - https://doi.org/10.1038/s41598-026-39056-8
+N1  - C03 | 设备验证实证 | 获取入口: https://www.nature.com/articles/s41598-026-39056-8 | 预定PDF: Lee2026_A_comprehensive_evaluation_framework_for_consumer_grade_EEG_devices_signal_q.pdf
+KW  - C_问题分析与改进
+ER  - 
+
+TY  - JOUR
+ID  - Kam2019
+TI  - Systematic comparison between a wireless EEG system with dry electrodes and a wired EEG system with wet electrodes
+AU  - Kam, Julia W Y
+AU  - Griffin, Sandon
+AU  - Shen, Alan
+AU  - Patel, Shawn
+AU  - Hinrichs, Hermann
+AU  - Heinze, Hans-Jochen
+AU  - Deouell, Leon Y
+AU  - Knight, Robert T
+PY  - 2019
+JF  - NeuroImage
+VL  - 184
+SP  - 119
+EP  - 129
+DO  - 10.1016/j.neuroimage.2018.09.012
+UR  - https://doi.org/10.1016/j.neuroimage.2018.09.012
+N1  - C04 | 设备比较实证；与BrainCo无直接对应 | 获取入口: https://pmc.ncbi.nlm.nih.gov/articles/PMC6568010/ | 预定PDF: Kam2019_Systematic_comparison_between_a_wireless_EEG_system_with_dry_electrodes_and.pdf
+KW  - C_问题分析与改进
+ER  - 
+
+TY  - JOUR
+ID  - Hobson2017
+TI  - The interpretation of mu suppression as an index of mirror neuron activity: past, present and future
+AU  - Hobson, Hannah M
+AU  - Bishop, Dorothy V M
+PY  - 2017
+JF  - Royal Society Open Science
+VL  - 4
+IS  - 3
+SP  - 160662
+DO  - 10.1098/rsos.160662
+UR  - https://doi.org/10.1098/rsos.160662
+N1  - C05 | 批判性综述 | 获取入口: https://pmc.ncbi.nlm.nih.gov/articles/PMC5383811/ | 预定PDF: Hobson2017_The_interpretation_of_mu_suppression_as_an_index_of_mirror_neuron_activity_p.pdf
+KW  - C_问题分析与改进
+ER  - 
+
+TY  - JOUR
+ID  - Ros2020
+TI  - Consensus on the reporting and experimental design of clinical and cognitive-behavioural neurofeedback studies (CRED-nf checklist)
+AU  - Ros, Tomas
+AU  - Enriquez-Geppert, Stefanie
+AU  - Zotev, Vadim
+AU  - Young, Kymberly D
+AU  - Wood, Guilherme
+AU  - Whitfield-Gabrieli, Susan
+AU  - Wan, Feng
+AU  - Vuilleumier, Patrik
+AU  - Vialatte, François
+AU  - Van De Ville, Dimitri
+AU  - Todder, Doron
+AU  - Surmeli, Tanju
+AU  - Sulzer, James S
+AU  - Strehl, Ute
+AU  - Sterman, Maurice Barry
+AU  - Steiner, Naomi J
+AU  - Sorger, Bettina
+AU  - Soekadar, Surjo R
+AU  - Sitaram, Ranganatha
+AU  - Sherlin, Leslie H
+AU  - Schönenberg, Michael
+AU  - Scharnowski, Frank
+AU  - Schabus, Manuel
+AU  - Rubia, Katya
+AU  - Rosa, Agostinho
+AU  - Reiner, Miriam
+AU  - Pineda, Jaime A
+AU  - Paret, Christian
+AU  - Ossadtchi, Alexei
+AU  - Nicholson, Andrew A
+AU  - Nan, Wenya
+AU  - Minguez, Javier
+AU  - Micoulaud-Franchi, Jean-Arthur
+AU  - Mehler, David M A
+AU  - Lührs, Michael
+AU  - Lubar, Joel
+AU  - Lotte, Fabien
+AU  - Linden, David E J
+AU  - Lewis-Peacock, Jarrod A
+AU  - Lebedev, Mikhail A
+AU  - Lanius, Ruth A
+AU  - Kübler, Andrea
+AU  - Kranczioch, Cornelia
+AU  - Koush, Yury
+AU  - Konicar, Lilian
+AU  - Kohl, Simon H
+AU  - Kober, Silivia E
+AU  - Klados, Manousos A
+AU  - Jeunet, Camille
+AU  - Janssen, T W P
+AU  - Huster, Rene J
+AU  - Hoedlmoser, Kerstin
+AU  - Hirshberg, Laurence M
+AU  - Heunis, Stephan
+AU  - Hendler, Talma
+AU  - Hampson, Michelle
+AU  - Guggisberg, Adrian G
+AU  - Guggenberger, Robert
+AU  - Gruzelier, John H
+AU  - Göbel, Rainer W
+AU  - Gninenko, Nicolas
+AU  - Gharabaghi, Alireza
+AU  - Frewen, Paul
+AU  - Fovet, Thomas
+AU  - Fernández, Thalía
+AU  - Escolano, Carlos
+AU  - Ehlis, Ann-Christine
+AU  - Drechsler, Renate
+AU  - deCharms, R Christopher
+AU  - Debener, Stefan
+AU  - De Ridder, Dirk
+AU  - Davelaar, Eddy J
+AU  - Congedo, Marco
+AU  - Cavazza, Marc
+AU  - Breteler, Marinus H M
+AU  - Brandeis, Daniel
+AU  - Bodurka, Jerzy
+AU  - Birbaumer, Niels
+AU  - Bazanova, Olga M
+AU  - Barth, Beatrix
+AU  - Bamidis, Panagiotis D
+AU  - Auer, Tibor
+AU  - Arns, Martijn
+AU  - Thibault, Robert T
+PY  - 2020
+JF  - Brain
+VL  - 143
+IS  - 6
+SP  - 1674
+EP  - 1685
+DO  - 10.1093/brain/awaa009
+UR  - https://doi.org/10.1093/brain/awaa009
+N1  - C06 | 专家共识/方法学 | 获取入口: https://pmc.ncbi.nlm.nih.gov/articles/PMC7296848/ | 预定PDF: Ros2020_Consensus_on_the_reporting_and_experimental_design_of_clinical_and_cognitive.pdf
+KW  - C_问题分析与改进
+ER  - 
+
+TY  - JOUR
+ID  - Mazon2019
+TI  - Effectiveness and usability of technology-based interventions for children and adolescents with ASD: A systematic review of reliability, consistency, generalization and durability related to the effects of intervention
+AU  - Mazon, Cécile
+AU  - Fage, Charles
+AU  - Sauzéon, Hélène
+PY  - 2019
+JF  - Computers in Human Behavior
+VL  - 93
+SP  - 235
+EP  - 251
+DO  - 10.1016/j.chb.2018.12.001
+UR  - https://doi.org/10.1016/j.chb.2018.12.001
+N1  - C07 | 人机交互系统综述 | 获取入口: https://orbi.uliege.be/handle/2268/248469 | 预定PDF: Mazon2019_Effectiveness_and_usability_of_technology_based_interventions_for_children_a.pdf
+KW  - C_问题分析与改进
+ER  - 
+
+TY  - JOUR
+ID  - Lyu2023
+TI  - Eggly: Designing Mobile Augmented Reality Neurofeedback Training Games for Children with Autism Spectrum Disorder
+AU  - Lyu, Yue
+AU  - An, Pengcheng
+AU  - Xiao, Yage
+AU  - Zhang, Zibo
+AU  - Zhang, Huan
+AU  - Katsuragawa, Keiko
+AU  - Zhao, Jian
+PY  - 2023
+JF  - Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies
+VL  - 7
+IS  - 2
+SP  - 67
+DO  - 10.1145/3596251
+UR  - https://doi.org/10.1145/3596251
+N1  - C08 | 同行评议HCI设计研究 | 获取入口: https://dblp.org/rec/journals/imwut/LyuAXZZK023.html | 预定PDF: Lyu2023_Eggly_Designing_Mobile_Augmented_Reality_Neurofeedback_Training_Games_for_Ch.pdf
+KW  - C_问题分析与改进
+ER  - 
+
+TY  - JOUR
+ID  - Paillard2025
+TI  - Benchmarking the utility of dry-electrode electroencephalography for clinical trials
+AU  - Paillard, Joseph
+AU  - Bomatter, Philipp
+AU  - Dubreuil-Vall, Laura
+AU  - Hipp, Jörg Felix
+AU  - Hawellek, David Johannes
+PY  - 2025
+JF  - Scientific Reports
+VL  - 15
+IS  - 1
+SP  - 33667
+DO  - 10.1038/s41598-025-18184-7
+UR  - https://doi.org/10.1038/s41598-025-18184-7
+N1  - C09 | 企业参与的设备比较实证（Roche） | 获取入口: https://pmc.ncbi.nlm.nih.gov/articles/PMC12480468/ | 预定PDF: Paillard2025_Benchmarking_the_utility_of_dry_electrode_electroencephalography_for_clinica.pdf
+KW  - C_问题分析与改进
+ER  - 
+
+TY  - JOUR
+ID  - Ratti2017
+TI  - Comparison of Medical and Consumer Wireless EEG Systems for Use in Clinical Trials
+AU  - Ratti, Elena
+AU  - Waninger, Shani
+AU  - Berka, Chris
+AU  - Ruffini, Giulio
+AU  - Verma, Ajay
+PY  - 2017
+JF  - Frontiers in Human Neuroscience
+VL  - 11
+SP  - 398
+DO  - 10.3389/fnhum.2017.00398
+UR  - https://doi.org/10.3389/fnhum.2017.00398
+N1  - C10 | 设备比较实证 | 获取入口: https://pmc.ncbi.nlm.nih.gov/articles/PMC5540902/ | 预定PDF: Ratti2017_Comparison_of_Medical_and_Consumer_Wireless_EEG_Systems_for_Use_in_Clinical.pdf
+KW  - C_问题分析与改进
+ER  - 
